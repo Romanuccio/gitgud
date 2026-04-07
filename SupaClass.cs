@@ -10,7 +10,7 @@ namespace gitgud
     {
         public void DoNothing()
         {
-
+            Console.WriteLine("actually does something.");
         }
     }
 }
